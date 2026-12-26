@@ -14,7 +14,7 @@
 
 ## About
 
-I build the parts of a system that move money and stock: payments, wallets, accounting and inventory, exposed as tested REST APIs. Two years of production Laravel across fintech, ERP, e-commerce and healthcare.
+I build the parts of a system that move money and stock: payments, wallets, accounting and inventory, exposed as tested REST APIs. 3 years of production Laravel across fintech, ERP, e-commerce and healthcare.
 
 Most of my work is for clients and employers, so it lives in private repositories. The contribution graph below includes that private activity (commit counts only, no code or repository names).
 
